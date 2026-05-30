@@ -1,0 +1,32 @@
+{
+  "name": "showcase-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && npm run build:1 && npm run build:2 && npm run build:3 && npm run build:4 && npm run build:5 && npm run build:6 && npm run build:7 && npm run build:8 && node scripts/assemble.js",
+    "build:1": "npm --prefix 1 install --legacy-peer-deps && npm --prefix 1 run build",
+    "build:2": "npm --prefix 2 install --legacy-peer-deps && npm --prefix 2 run build",
+    "build:3": "npm --prefix 3 install --legacy-peer-deps && npm --prefix 3 run build",
+    "build:4": "npm --prefix 4 install --legacy-peer-deps && npm --prefix 4 run build",
+    "build:5": "npm --prefix 5 install --legacy-peer-deps && npm --prefix 5 run build",
+    "build:6": "npm --prefix 6 install --legacy-peer-deps && npm --prefix 6 run build",
+    "build:7": "npm --prefix 7 install --legacy-peer-deps && npm --prefix 7 run build",
+    "build:8": "npm --prefix 8 install --legacy-peer-deps && npm --prefix 8 run build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "@types/react": "^19.0.8",
+    "@types/react-dom": "^19.0.3",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0"
+  }
+}
