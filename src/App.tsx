@@ -31,7 +31,7 @@ export default function App() {
         <main className="portal-grid">
           
           {/* Card 01: ToonHub Figurines (Active Showcase) */}
-          <a href="/1/" className="project-card glass-panel toonhub col-8">
+          <a href="/1/" target="_blank" rel="noopener noreferrer" className="project-card glass-panel toonhub col-8">
             <div className="card-glow" />
             
             <div className="card-top">
@@ -92,7 +92,7 @@ export default function App() {
           </div>
 
           {/* Card 02: Nuel 3D Creator (Active Showcase) */}
-          <a href="/2/" className="project-card glass-panel toonhub col-6">
+          <a href="/2/" target="_blank" rel="noopener noreferrer" className="project-card glass-panel toonhub col-6">
             <div className="card-glow" style={{ background: 'linear-gradient(135deg, #B600A8, #7621B0)' }} />
             
             <div className="card-top">
@@ -126,7 +126,7 @@ export default function App() {
           </a>
 
           {/* Card 03: Prisma Studio (Active Showcase) */}
-          <a href="/3/" className="project-card glass-panel toonhub col-6">
+          <a href="/3/" target="_blank" rel="noopener noreferrer" className="project-card glass-panel toonhub col-6">
             <div className="card-glow" style={{ background: 'linear-gradient(135deg, #DEDBC8, #101010)' }} />
             
             <div className="card-top">
@@ -161,7 +161,7 @@ export default function App() {
           </a>
 
           {/* Card 04: Velorah® (Active Showcase) */}
-          <a href="/4/" className="project-card glass-panel toonhub col-6">
+          <a href="/4/" target="_blank" rel="noopener noreferrer" className="project-card glass-panel toonhub col-6">
             <div className="card-glow" style={{ background: 'linear-gradient(135deg, #0A2E44, #001F33)' }} />
             
             <div className="card-top">
@@ -195,7 +195,7 @@ export default function App() {
           </a>
 
           {/* Card 05: Aethera® (Active Showcase) */}
-          <a href="/5/" className="project-card glass-panel toonhub col-6">
+          <a href="/5/" target="_blank" rel="noopener noreferrer" className="project-card glass-panel toonhub col-6">
             <div className="card-glow" style={{ background: 'linear-gradient(135deg, #E5E5E5, #6F6F6F)' }} />
             
             <div className="card-top">
@@ -229,7 +229,7 @@ export default function App() {
           </a>
 
           {/* Card 06: Astraea Voyage (Active Showcase) */}
-          <a href="/6/" className="project-card glass-panel toonhub col-6">
+          <a href="/6/" target="_blank" rel="noopener noreferrer" className="project-card glass-panel toonhub col-6">
             <div className="card-glow" style={{ background: 'linear-gradient(135deg, #1f1c2c, #928dab)' }} />
             
             <div className="card-top">
@@ -262,7 +262,7 @@ export default function App() {
           </a>
 
           {/* Card 07: VEX (Active Showcase) */}
-          <a href="/7/" className="project-card glass-panel toonhub col-6">
+          <a href="/7/" target="_blank" rel="noopener noreferrer" className="project-card glass-panel toonhub col-6">
             <div className="card-glow" style={{ background: 'linear-gradient(135deg, #ffffff, #1a1a1a)' }} />
             
             <div className="card-top">
@@ -295,7 +295,7 @@ export default function App() {
           </a>
 
           {/* Card 08: SkyElite (Active Showcase) */}
-          <a href="/8/" className="project-card glass-panel toonhub col-6">
+          <a href="/8/" target="_blank" rel="noopener noreferrer" className="project-card glass-panel toonhub col-6">
             <div className="card-glow" style={{ background: 'linear-gradient(135deg, #202A36, #4A5568)' }} />
             
             <div className="card-top">
